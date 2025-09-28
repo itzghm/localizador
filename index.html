@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fecha, Hora y Ubicación de Archivos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Fecha, hora y ubicación de archivos</h1>
+
+    <section class="card">
+      <h2>Fecha</h2>
+      <p id="fecha" class="big"></p>
+    </section>
+
+    <section class="card">
+      <h2>Hora</h2>
+      <p id="hora" class="big"></p>
+    </section>
+
+    <section class="card">
+      <h2>Ubicación de archivos</h2>
+      <p>Estos archivos están separados y referenciados desde <code>index.html</code>:</p>
+      <ul id="fileList" class="file-list"></ul>
+      <small class="hint">Haz clic en un nombre para abrirlo si está disponible localmente.</small>
+    </section>
+
+    <footer>
+      <button id="copyPaths">Copiar rutas al portapapeles</button>
+      <p class="credits">Hecho con HTML • CSS • JavaScript</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
